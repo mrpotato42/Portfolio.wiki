@@ -3,6 +3,7 @@
 ***
 
 ![image](https://github.com/mrpotato42/Portfolio/assets/65932554/87f12527-45af-47b9-9839-6d1ee5603ce8)
+
 _(Context: A new empty row is generated after the content of the first row.)_
 
 ### This problem was caused by improper use of grids.
